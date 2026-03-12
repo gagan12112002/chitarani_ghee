@@ -1,0 +1,60 @@
+/* ================= POLICY PAGE ================= */
+
+.policy-wrapper {
+    background: #f7f5ef;
+    padding: 80px 20px;
+}
+
+.policy-container {
+    max-width: 1000px;
+    margin: auto;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.policy-container h1 {
+    font-size: 34px;
+    color: #2e6b34;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.policy-container h3 {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #2e6b34;
+}
+
+.policy-container p {
+    margin-top: 10px;
+    color: #555;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.policy-container ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.policy-container li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .policy-container{
+        padding:30px 20px;
+    }
+
+    .policy-container h1{
+        font-size:26px;
+    }
+}
+
+
+
+
